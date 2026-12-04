@@ -1,0 +1,28 @@
+Genuine Speech GMM
+Spoofed Speech GMM
+
+score = log P(features | genuine GMM) - log P(features | spoof GMM)
+
+Use same parameters used in the strongest traditional anti-spoofing baselines
+
+Feature dimension: 20
++ Delta
++ Delta-Delta
+Total dimension = 60
+
+Speed      	= Delta
+Acceleration 	= Delta-Delta
+
+Number of mixtures = 512
+Covariance type = diagonal
+EM iterations = 10
+
+Sample rate = 16 kHz
+Pre-emphasis = 0.97 
+
+Frame length = 25 ms
+Frame shift = 12.5 ms
+
+Number of filters = 20
+
+EER and min t-dcf

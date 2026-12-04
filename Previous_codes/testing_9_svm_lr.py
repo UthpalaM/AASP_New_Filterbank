@@ -18,11 +18,11 @@ from tqdm import tqdm
 # AUDIO_DIR_REAL = "/home/uthpala/Uthpala/Workspace/Datasets/release_in_the_wild/real"
 # AUDIO_DIR_FAKE = "/home/uthpala/Uthpala/Workspace/Datasets/release_in_the_wild/fake"
 
-# AUDIO_DIR_REAL = "/home/uthpala/Uthpala/Workspace/Datasets/testing/real"
-# AUDIO_DIR_FAKE = "/home/uthpala/Uthpala/Workspace/Datasets/testing/fake"
+AUDIO_DIR_REAL = "/home/uthpala/Uthpala/Workspace/Datasets/testing/real"
+AUDIO_DIR_FAKE = "/home/uthpala/Uthpala/Workspace/Datasets/testing/fake"
 
-AUDIO_DIR_REAL = r"D:\Resubmission-FBC\Random_work\May-1\AASP_Deepfake_Bessel\Datasets\ITW_original\real"
-AUDIO_DIR_FAKE = r"D:\Resubmission-FBC\Random_work\May-1\AASP_Deepfake_Bessel\Datasets\ITW_original\fake"
+# AUDIO_DIR_REAL = r"D:\Resubmission-FBC\Random_work\May-1\AASP_Deepfake_Bessel\Datasets\ITW_original\real"
+# AUDIO_DIR_FAKE = r"D:\Resubmission-FBC\Random_work\May-1\AASP_Deepfake_Bessel\Datasets\ITW_original\fake"
 
 
 def load_and_normalize(path, fs):

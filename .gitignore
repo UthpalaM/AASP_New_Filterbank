@@ -1,2 +1,5 @@
 venv/
 .venv/
+*.npy
+__pycache__/
+*.nfsAD1C

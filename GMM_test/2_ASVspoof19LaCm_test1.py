@@ -3,7 +3,7 @@ ASVspoof 2019 LA CM baselines: LFCC-GMM and CQCC-GMM
 Outputs: Dev/Eval min t-DCF and EER (%)
 pip install numpy scipy soundfile librosa joblib tqdm
 """
-# nohup python3 asv19_baselines.py lfcc cqcc > log.txt 2>&1 &.
+# nohup python3 asv19_baselines.py lfcc cqcc > log.txt 2>&1 &
 # nohup python3 asv19_baselines.py lfcc > log_lfcc.txt 2>&1 &
 
 import os, sys, numpy as np, soundfile as sf, librosa
@@ -28,7 +28,7 @@ N_JOBS = -2
 
 # ------------------------- config -------------------------
 N_MIX = 512          # GMM components (baseline)
-EM_ITERS = 10
+EM_ITERS = 20
 MAX_TRAIN_FRAMES = 3_000_000   # e.g. 3_000_000 to subsample spoof frames if RAM/time is an issue
 SEED = 0
 # t-DCF cost model (ASVspoof 2019)
@@ -56,7 +56,7 @@ def lfcc(y, sr=16000, win=0.020, hop=0.010, nfft=512, n_filt=20, n_ceps=20, pree
     fr = y[np.minimum(idx, len(y) - 1)] * np.hamming(wl)
     P = np.abs(np.fft.rfft(fr, nfft)) ** 2
     # linear triangular filterbank 0 - sr/2
-    edges = np.linspace(0, sr / 2, n_filt + 2)
+    edges = np.linspace(30, sr / 2, n_filt + 2)
     bins = np.fft.rfftfreq(nfft, 1 / sr)
     fb = np.zeros((n_filt, len(bins)))
     for i in range(n_filt):

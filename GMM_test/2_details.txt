@@ -3,5 +3,24 @@ RAM: Each CQCC worker uses a few hundred MB, so 9 workers is nowhere near your 2
 GMM EM: BLAS will use all 10 cores automatically. Expect about 30-60 min per feature type for the spoof GMM.
 Total: About 3-4 h for both systems, less if you run LFCC alone first as a sanity check
 
-# nohup python3 asv19_baselines.py lfcc cqcc > log.txt 2>&1 &.
-# nohup python3 asv19_baselines.py lfcc > log_lfcc.txt 2>&1 &
+# nohup python3 2_ASVspoof19LaCm_test1.py lfcc cqcc > log.txt 2>&1 &
+# nohup python3 2_ASVspoof19LaCm_test1.py lfcc > log_lfcc.txt 2>&1 &
+# nohup python3 -u 2_ASVspoof19LaCm_test1.py lfcc > log_lfcc.txt 2>&1 &
+
+ps -p <ID> check if its running
+tail -f log_lfcc.txt to see the output in the terminal
+htop to see the memory allocation
+
+
+Matches the protocol:
+
+It trains only on ASVspoof2019_LA_train, using the official cm.train.trn list, with no dev or eval data.
+It trains one GMM on bonafide and one on spoof, and scores each utterance as the log-likelihood ratio.
+It evaluates on dev and eval separately, with EER computed on the CM scores.
+Min t-DCF uses the official cost model (Pspoof 0.05, Cmiss 1, Cfa 10). The ASV Pfa, Pmiss and Pmiss_spoof come from the ASV score files at the ASV EER threshold, as in the official evaluation code.
+
+Differs from the official baselines:
+
+The CQT hop is 16 ms rather than the MATLAB toolbox's 10 ms, which affects CQCC most.
+The GMM is my own EM with random-from-data initialisation and 10 iterations, not the official MATLAB GMM code, so scores won't match bit-for-bit.
+The LFCC and CQCC settings are from my recollection of the baseline, and I didn't check them against the papers.

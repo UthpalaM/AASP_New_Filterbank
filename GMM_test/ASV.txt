@@ -1,0 +1,10 @@
+• B01 (CQCC-GMM). Extracts 30-dimensional Constant Q Cepstral Coefficients (including static, delta, and delta-delta coefficients for 90 total features) using a variable time-frequency resolution transform.
+• B02 (LFCC-GMM). Extracts 20-dimensional Linear Frequency Cepstral Coefficients (including static, delta, and delta-delta coefficients for 60 total features) derived from a short-term Fourier transform with linearly spaced filterbanks.
+• Shared GMM Backend. Both front-ends feed into two separate 512-component GMMs—one trained on bona fide speech and one on spoofed speech using 20 iterations of Expectation-Maximization (EM). Final trial scores are computed as the log-likelihood ratio between the two models.
+• Common ASV System. When evaluating tandem performance via the primary minimum normalized tandem detection cost function (min t-DCF) metric, countermeasure scores are paired with a fixed speaker verification system built on x-vector embeddings and a Probabilistic Linear Discriminant Analysis (PLDA) backend.
+
+
+
+Baseline ID	System	Dev min t-DCF	Dev EER (%)	Eval min t-DCF	Eval EER (%)
+B01		CQCC-GMM	0.0123	0.43%		0.2366		9.57%
+B02		LFCC-GMM	0.0663	2.71%		0.2116		8.09%

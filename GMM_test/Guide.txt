@@ -26,3 +26,9 @@ Frame shift = 12.5 ms
 Number of filters = 20
 
 EER and min t-dcf
+
+DET curve
+
+
+
+

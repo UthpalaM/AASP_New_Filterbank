@@ -1,0 +1,7 @@
+Extraction time: LFCC takes about 10-15 min for all ~120k files. CQCC takes roughly 1-1.5 h, depending on clock speed.
+RAM: Each CQCC worker uses a few hundred MB, so 9 workers is nowhere near your 27 GB.
+GMM EM: BLAS will use all 10 cores automatically. Expect about 30-60 min per feature type for the spoof GMM.
+Total: About 3-4 h for both systems, less if you run LFCC alone first as a sanity check
+
+# nohup python3 asv19_baselines.py lfcc cqcc > log.txt 2>&1 &.
+# nohup python3 asv19_baselines.py lfcc > log_lfcc.txt 2>&1 &

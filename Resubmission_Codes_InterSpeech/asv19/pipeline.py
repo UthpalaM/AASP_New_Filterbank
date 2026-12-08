@@ -1,4 +1,4 @@
-import os, numpy as np
+import os, pickle, numpy as np
 import config as C
 from dataio import get_feats, score_subset
 from gmm import DiagGMM
@@ -16,6 +16,16 @@ def train_models(kind):
         models[lab] = DiagGMM(C.N_MIX, C.EM_ITERS, C.SEED).fit(X)
     return models
 
+def get_models(kind):
+    """Train on ASVspoof19 LA train once, then reuse from disk (shared by main.py and itw_test.py)."""
+    os.makedirs(C.CACHE, exist_ok=True)
+    pk = os.path.join(C.CACHE, f"gmm_{kind}.pkl")
+    if os.path.exists(pk):
+        with open(pk, "rb") as f: return pickle.load(f)
+    models = train_models(kind)
+    with open(pk, "wb") as f: pickle.dump(models, f)
+    return models
+
 def evaluate(kind, models):
     res = {}
     for subset in ("dev", "eval"):
@@ -28,4 +38,4 @@ def evaluate(kind, models):
     return res
 
 def run(kind):
-    return evaluate(kind, train_models(kind))
+    return evaluate(kind, get_models(kind))

@@ -18,7 +18,7 @@ N_JOBS = -2
 # ---- GMM ----
 N_MIX = 512
 EM_ITERS = 20
-MAX_TRAIN_FRAMES = 3_000_000   # None = use all frames
+MAX_TRAIN_FRAMES = None   # None = use all frames
 SEED = 0
 
 # ---- t-DCF cost model (ASVspoof 2019) ----

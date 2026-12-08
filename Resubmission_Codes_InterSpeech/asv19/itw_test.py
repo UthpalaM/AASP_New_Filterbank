@@ -6,7 +6,7 @@ python3 itw_test.py                       # all scales
 python3 itw_test.py lfcc mfcc newscale    # subset
 python3 itw_test.py --rescore ...         # ignore cached ITW scores
 """
-import os, sys, csv, pickle, numpy as np, soundfile as sf, librosa
+import os, sys, csv, numpy as np, soundfile as sf, librosa
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from scipy.stats import norm
@@ -14,7 +14,7 @@ from joblib import Parallel, delayed
 from tqdm import tqdm
 import config as C
 from features import FEATS
-from pipeline import train_models
+from pipeline import get_models
 from metrics import compute_det_curve, compute_eer
 
 # ------------------------- ITW settings -------------------------
@@ -69,16 +69,6 @@ def _extract(path, kind):
     if y.ndim > 1: y = y.mean(1)
     if sr != SR: y = librosa.resample(y, orig_sr=sr, target_sr=SR)
     return FEATS[kind](y.astype(np.float64), SR)
-
-def get_models(kind):
-    """Train on ASVspoof19 LA train once, then reuse from disk."""
-    os.makedirs(C.CACHE, exist_ok=True)
-    pk = os.path.join(C.CACHE, f"gmm_{kind}.pkl")
-    if os.path.exists(pk):
-        with open(pk, "rb") as f: return pickle.load(f)
-    models = train_models(kind)
-    with open(pk, "wb") as f: pickle.dump(models, f)
-    return models
 
 def score_itw(kind, paths, models, batch=500):
     out = []

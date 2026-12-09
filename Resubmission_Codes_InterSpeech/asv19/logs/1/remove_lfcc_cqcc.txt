@@ -67586,3 +67586,5 @@ CQCC-GMM               0.0027        0.19          0.1981         7.83
   EM 8/20  avg loglik -7.9924
   EM 9/20  avg loglik -7.9136
   EM 10/20  avg loglik -7.8539
+  EM 11/20  avg loglik -7.8072
+  EM 12/20  avg loglik -7.7697

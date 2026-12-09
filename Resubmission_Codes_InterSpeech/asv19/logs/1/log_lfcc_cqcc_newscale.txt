@@ -1,0 +1,149 @@
+nohup: ignoring input
+System          Dev min t-DCF  Dev EER(%)  Eval min t-DCF  Eval EER(%)
+[lfcc] training bonafide GMM on (870450, 60)
+  EM 1/20  avg loglik -22.9117
+  EM 2/20  avg loglik -11.8762
+  EM 3/20  avg loglik -8.2655
+  EM 4/20  avg loglik -7.2591
+  EM 5/20  avg loglik -6.8319
+  EM 6/20  avg loglik -6.6067
+  EM 7/20  avg loglik -6.4597
+  EM 8/20  avg loglik -6.3531
+  EM 9/20  avg loglik -6.2725
+  EM 10/20  avg loglik -6.2081
+  EM 11/20  avg loglik -6.1540
+  EM 12/20  avg loglik -6.1080
+  EM 13/20  avg loglik -6.0692
+  EM 14/20  avg loglik -6.0365
+  EM 15/20  avg loglik -6.0091
+  EM 16/20  avg loglik -5.9857
+  EM 17/20  avg loglik -5.9656
+  EM 18/20  avg loglik -5.9479
+  EM 19/20  avg loglik -5.9323
+  EM 20/20  avg loglik -5.9183
+[lfcc] training spoof GMM on (7786672, 60)
+  EM 1/20  avg loglik -22.2080
+  EM 2/20  avg loglik -10.4295
+  EM 3/20  avg loglik -7.1951
+  EM 4/20  avg loglik -6.2447
+  EM 5/20  avg loglik -5.7729
+  EM 6/20  avg loglik -5.4870
+  EM 7/20  avg loglik -5.2852
+  EM 8/20  avg loglik -5.1231
+  EM 9/20  avg loglik -4.9903
+  EM 10/20  avg loglik -4.8900
+  EM 11/20  avg loglik -4.8148
+  EM 12/20  avg loglik -4.7590
+  EM 13/20  avg loglik -4.7098
+  EM 14/20  avg loglik -4.6676
+  EM 15/20  avg loglik -4.6332
+  EM 16/20  avg loglik -4.6014
+  EM 17/20  avg loglik -4.5742
+  EM 18/20  avg loglik -4.5501
+  EM 19/20  avg loglik -4.5277
+  EM 20/20  avg loglik -4.5088
+
+lfcc-dev:   0%|          | 0/13 [00:00<?, ?it/s]
+lfcc-dev:   8%|▊         | 1/13 [00:53<10:46, 53.87s/it]
+lfcc-dev:  15%|█▌        | 2/13 [01:53<10:30, 57.35s/it]
+lfcc-dev:  23%|██▎       | 3/13 [03:13<11:17, 67.74s/it]
+lfcc-dev:  31%|███       | 4/13 [04:45<11:34, 77.15s/it]
+lfcc-dev:  38%|███▊      | 5/13 [06:15<10:55, 81.95s/it]
+lfcc-dev:  46%|████▌     | 6/13 [07:28<09:12, 78.89s/it]
+lfcc-dev:  54%|█████▍    | 7/13 [08:26<07:11, 71.90s/it]
+lfcc-dev:  62%|██████▏   | 8/13 [09:21<05:33, 66.67s/it]
+lfcc-dev:  69%|██████▉   | 9/13 [10:19<04:15, 63.83s/it]
+lfcc-dev:  77%|███████▋  | 10/13 [11:21<03:10, 63.45s/it]
+lfcc-dev:  85%|████████▍ | 11/13 [12:18<02:02, 61.23s/it]
+lfcc-dev:  92%|█████████▏| 12/13 [13:27<01:03, 63.65s/it]
+lfcc-dev: 100%|██████████| 13/13 [14:10<00:00, 57.40s/it]
+lfcc-dev: 100%|██████████| 13/13 [14:10<00:00, 65.41s/it]
+
+lfcc-eval:   0%|          | 0/36 [00:00<?, ?it/s]
+lfcc-eval:   3%|▎         | 1/36 [00:49<28:58, 49.67s/it]
+lfcc-eval:   6%|▌         | 2/36 [01:39<28:18, 49.95s/it]
+lfcc-eval:   8%|▊         | 3/36 [03:04<36:07, 65.69s/it]
+lfcc-eval:  11%|█         | 4/36 [03:58<32:37, 61.16s/it]
+lfcc-eval:  14%|█▍        | 5/36 [04:56<31:00, 60.00s/it]
+lfcc-eval:  17%|█▋        | 6/36 [06:00<30:44, 61.47s/it]
+lfcc-eval:  19%|█▉        | 7/36 [07:02<29:46, 61.59s/it]
+lfcc-eval:  22%|██▏       | 8/36 [07:57<27:42, 59.37s/it]
+lfcc-eval:  25%|██▌       | 9/36 [08:46<25:21, 56.36s/it]
+lfcc-eval:  28%|██▊       | 10/36 [09:44<24:36, 56.77s/it]
+lfcc-eval:  31%|███       | 11/36 [10:34<22:49, 54.77s/it]
+lfcc-eval:  33%|███▎      | 12/36 [11:27<21:40, 54.17s/it]
+lfcc-eval:  36%|███▌      | 13/36 [12:17<20:17, 52.96s/it]
+lfcc-eval:  39%|███▉      | 14/36 [13:04<18:43, 51.06s/it]
+lfcc-eval:  42%|████▏     | 15/36 [13:59<18:20, 52.39s/it]
+lfcc-eval:  44%|████▍     | 16/36 [14:57<17:57, 53.87s/it]
+lfcc-eval:  47%|████▋     | 17/36 [15:50<17:00, 53.69s/it]
+lfcc-eval:  50%|█████     | 18/36 [16:47<16:22, 54.58s/it]
+lfcc-eval:  53%|█████▎    | 19/36 [17:41<15:25, 54.43s/it]
+lfcc-eval:  56%|█████▌    | 20/36 [18:42<15:02, 56.41s/it]
+lfcc-eval:  58%|█████▊    | 21/36 [19:29<13:22, 53.52s/it]
+lfcc-eval:  61%|██████    | 22/36 [20:51<14:30, 62.18s/it]
+lfcc-eval:  64%|██████▍   | 23/36 [21:40<12:36, 58.20s/it]
+lfcc-eval:  67%|██████▋   | 24/36 [22:42<11:53, 59.44s/it]
+lfcc-eval:  69%|██████▉   | 25/36 [23:31<10:18, 56.25s/it]
+lfcc-eval:  72%|███████▏  | 26/36 [24:23<09:08, 54.85s/it]
+lfcc-eval:  75%|███████▌  | 27/36 [25:18<08:14, 54.95s/it]
+lfcc-eval:  78%|███████▊  | 28/36 [26:10<07:11, 53.98s/it]
+lfcc-eval:  81%|████████  | 29/36 [27:04<06:18, 54.05s/it]
+lfcc-eval:  83%|████████▎ | 30/36 [27:53<05:15, 52.52s/it]
+lfcc-eval:  86%|████████▌ | 31/36 [28:47<04:25, 53.11s/it]
+lfcc-eval:  89%|████████▉ | 32/36 [29:39<03:30, 52.64s/it]
+lfcc-eval:  92%|█████████▏| 33/36 [30:31<02:37, 52.66s/it]
+lfcc-eval:  94%|█████████▍| 34/36 [31:23<01:44, 52.23s/it]
+lfcc-eval:  97%|█████████▋| 35/36 [32:12<00:51, 51.41s/it]
+lfcc-eval: 100%|██████████| 36/36 [32:47<00:00, 46.47s/it]
+lfcc-eval: 100%|██████████| 36/36 [32:47<00:00, 54.65s/it]
+LFCC-GMM               0.0826        3.15          0.2819        10.85
+
+cqcc-train:   0%|          | 0/25380
+cqcc-train: 100%|██████████| 25380/25380 [1:18:58<00:00,  5.36it/s]
+[cqcc] training bonafide GMM on (547734, 90)
+  EM 1/20  avg loglik -312.1534
+  EM 2/20  avg loglik -291.3638
+  EM 3/20  avg loglik -288.4648
+  EM 4/20  avg loglik -287.4758
+  EM 5/20  avg loglik -286.9931
+  EM 6/20  avg loglik -286.7088
+  EM 7/20  avg loglik -286.5155
+  EM 8/20  avg loglik -286.3730
+  EM 9/20  avg loglik -286.2647
+  EM 10/20  avg loglik -286.1834
+  EM 11/20  avg loglik -286.1169
+  EM 12/20  avg loglik -286.0601
+  EM 13/20  avg loglik -286.0114
+  EM 14/20  avg loglik -285.9702
+  EM 15/20  avg loglik -285.9358
+  EM 16/20  avg loglik -285.9067
+  EM 17/20  avg loglik -285.8813
+  EM 18/20  avg loglik -285.8593
+  EM 19/20  avg loglik -285.8399
+  EM 20/20  avg loglik -285.8227
+[cqcc] training spoof GMM on (4899274, 90)
+  EM 1/20  avg loglik -311.6826
+  EM 2/20  avg loglik -292.8490
+  EM 3/20  avg loglik -288.5874
+  EM 4/20  avg loglik -287.1159
+  EM 5/20  avg loglik -286.4496
+  EM 6/20  avg loglik -286.1042
+  EM 7/20  avg loglik -285.8705
+  EM 8/20  avg loglik -285.6942
+  EM 9/20  avg loglik -285.5525
+  EM 10/20  avg loglik -285.4441
+  EM 11/20  avg loglik -285.3692
+  EM 12/20  avg loglik -285.3137
+  EM 13/20  avg loglik -285.2711
+  EM 14/20  avg loglik -285.2357
+  EM 15/20  avg loglik -285.2044
+  EM 16/20  avg loglik -285.1754
+  EM 17/20  avg loglik -285.1486
+  EM 18/20  avg loglik -285.1228
+  EM 19/20  avg loglik -285.0976
+  EM 20/20  avg loglik -285.0781
+
+cqcc-dev:   0%|          | 0/13
+cqcc-eval: 100%|██████████| 36/36 [3:59:31<00:00, 399.20s/it]
+CQCC-GMM               0.0027        0.19          0.1981         7.83
